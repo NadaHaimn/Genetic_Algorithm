@@ -1,5 +1,10 @@
 # GA Visualizer — 10 Algorithm Interactive Suite
 
+[![Live Streamlit Demo](https://img.shields.io/badge/🚀_Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://geneticalgorithm-xk2iv2cvvcv7uhkubwga4h.streamlit.app/)
+
+> **Try it live:** https://geneticalgorithm-xk2iv2cvvcv7uhkubwga4h.streamlit.app/
+
+
 A professional animated visualization suite for Genetic Algorithms and
 Optimization, built with Python + Matplotlib.
 
